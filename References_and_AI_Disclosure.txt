@@ -1,0 +1,17 @@
+GCI WORLD 2026 FINAL ASSIGNMENT — REFERENCES
+
+[1] Malawi Communications Regulatory Authority (MACRA). (2024). Summary of Key Telecommunications Indicators (Q4 2022 to Q4 2024).
+https://macra.mw/wp-admin/admin-ajax.php?action=wpfd&juwpfisadmin=false&preview=1&task=file.download&token=&wpfd_category_id=16&wpfd_file_id=253013
+
+[2] Ministry of Finance, Economic Planning and Decentralisation, Government of Malawi. (2026). Annual Economic Report 2026. Chapter 20: Information and Communication Technology, Table 20.1, p. 260.
+https://www.finance.gov.mw/documents/uploads/2026-03/Doc%202_2026%20Annual%20Economic%20Report.pdf
+
+[3] Airtel Malawi plc. (2026). 27th Annual General Meeting Pack: Directors' Report for the year ended 31 December 2025.
+https://cdn-webportal.airtelstream.net/website/malawi/assets/pdf/Airtel-Malawi-Plc-27th-AGM-Pack.pdf
+
+[4] GCI World 2026. Final Assignment README and Telecom Tutorial. Course materials supplied by the participant.
+
+AI USE DISCLOSURE — REVIEW AND EDIT TO MATCH WHAT YOU ACTUALLY DID
+Generative AI (ChatGPT) was used as an assistant for planning the analysis, developing and debugging code, interpreting model outputs, structuring the business proposal, and drafting presentation content. The supplied CSV data were programmatically inspected and model metrics were calculated by running the analysis. The participant should review the work, understand the methods and findings, and make any required corrections before submission.
+
+IMPORTANT: The assignment instructions request a URL to the generative-AI chat history in the References field if AI was used. Create a share link for this conversation in ChatGPT (if permitted by your privacy preferences) and paste it into Omnicampus. Do not submit this text without confirming it accurately describes your use of AI.
